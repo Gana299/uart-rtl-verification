@@ -53,5 +53,5 @@ VCD info: dumpfile uart.vcd opened for output.
 tb/tb_uart.sv:181: $finish called at 5397487213 (1ps)
 
 ```
-![waveform] (waveform.png)
+![waveform](waveform.png)
 Add a waveform screenshot (e.g. `docs/waveform.png`) showing `tx_serial` and `rx_valid`.
