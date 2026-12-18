@@ -33,7 +33,7 @@ gtkwave uart.vcd        # optional: view waveforms
 ```
 
 ## Results
-Paste your simulation output here (it should end with `RESULT: PASS`):
+"Simulation output:"
 
 ```
 VCD info: dumpfile uart.vcd opened for output.
@@ -54,4 +54,4 @@ tb/tb_uart.sv:181: $finish called at 5397487213 (1ps)
 
 ```
 ![waveform](waveform.png)
-Add a waveform screenshot (e.g. `docs/waveform.png`) showing `tx_serial` and `rx_valid`.
+"Waveform: transmission and reception of byte 0x55(tx_serial, rx_valid, rx_data)."
