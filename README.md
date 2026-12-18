@@ -36,7 +36,22 @@ gtkwave uart.vcd        # optional: view waveforms
 Paste your simulation output here (it should end with `RESULT: PASS`):
 
 ```
-<paste your terminal output>
-```
+VCD info: dumpfile uart.vcd opened for output.
+---- directed tests ----
+---- framing-error test ----
+---- 50 random bytes ----
+=====================================
+ Bytes sent             : 59
+ Bytes received OK      : 59
+ Framing errors caught  : 1 (expected 1)
+ Errors                 : 0
+ Coverage: bits seen 0  : 11111111
+ Coverage: bits seen 1  : 11111111
+ Coverage: 00=1 FF=1 55=1 AA=1 frame_err=1
+ RESULT: PASS
+=====================================
+tb/tb_uart.sv:181: $finish called at 5397487213 (1ps)
 
+```
+![waveform] (waveform.png)
 Add a waveform screenshot (e.g. `docs/waveform.png`) showing `tx_serial` and `rx_valid`.
